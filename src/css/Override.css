@@ -1,0 +1,26 @@
+.rsw-editor{
+    max-height: 12rem;
+}
+
+.p-confirm-dialog-accept {
+    background-color: green;
+    border:black 2px solid;
+}
+
+.p-confirm-dialog-accept:hover {
+    border: gray 2px solid;
+}
+
+.p-confirm-dialog-reject {
+    background-color: red;
+    color: white;
+    border: black 2px solid;
+}
+
+.p-confirm-dialog-reject:hover {
+    border: gray 2px solid;
+}
+
+.p-dialog-header-icon {
+    display: none;
+}

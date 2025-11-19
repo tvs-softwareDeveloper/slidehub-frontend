@@ -1,0 +1,427 @@
+/*Page styling*/
+.pageContainer {
+    display: grid;
+    grid-template-columns: repeat(1);
+    justify-items: center;
+}
+
+.pageContainerOverview {
+    margin-top:10rem;
+    display: grid;
+    grid-template-columns: repeat(1);
+    justify-items: center;
+}
+
+.formContainer {
+    display: grid;
+    grid-template-columns: repeat(1);
+    justify-items: center;
+}
+
+.header {
+    font-size: 3rem;
+    text-align: center;
+    font-weight: 700;
+    margin-top: 2rem;
+}
+
+.buttonContainer {
+    align-items: center;
+    display: flex;
+    gap: 2rem;
+}
+
+.buttonContainerPage {
+    align-items: center;
+    display: flex;
+    gap: 2rem;
+    margin-left: 10rem;
+}
+
+label {
+    color: black;
+}
+
+.addButton {
+    background-color: #0185D2;
+    color:white;
+    text-align: center;
+
+}
+
+.buttonIconStyle{
+    padding-top:0.4rem;
+    padding-bottom:0.4rem;
+    padding-left:0.4rem;
+}
+
+/* styling for pages with form add/edit*/
+.formContainer {
+    margin-top: 3rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+    width: 80%
+}
+
+.formContainerSingle {
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: repeat(1);
+    justify-items: center;
+}
+
+.formPart {
+    width: 100%;
+    max-height:400px;
+    padding: 1rem;
+    max-width: 500px;
+}
+
+.formPartBig {
+    width: 100%;
+    max-height: 400px;
+    padding: 1rem;
+}
+
+.fieldGroup {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top:0.5rem;
+}
+
+    .fieldGroup label {
+        box-sizing: border-box;
+        flex: 1;
+        text-align: left;
+        padding-right: 10px;
+        font-size: 1.2rem;
+        font-weight: 600;
+    }
+
+    .fieldGroup input {
+        box-sizing: border-box;
+        flex: 2;
+        max-width: 300px;
+        padding: 5px;
+        width: 300px;
+        height: 2.5rem;
+        border: solid 1px black;
+        border-radius: 5px;
+        background-color: white;
+        font-size: 1rem;
+        font-weight: 540;
+        flex: none;
+    }
+
+    .fieldGroup select {
+        box-sizing: border-box;
+        flex: 2;
+        max-width: 300px;
+        padding: 5px;
+        width: 300px;
+        height: 2.5rem;
+        border: solid 1px black;
+        border-radius: 5px;
+        background-color: white;
+        font-size: 1rem;
+        font-weight: 540;
+        flex: none;
+    }
+
+.defaultLabel {
+    box-sizing: border-box;
+    flex: 1;
+    text-align: left;
+    padding-right: 10px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.defaultInput {
+    box-sizing: border-box;
+    flex: 2;
+    max-width: 300px;
+    padding: 5px;
+    width: 300px;
+    height: 2.5rem;
+    border: solid 1px black;
+    border-radius: 5px;
+    background-color: white;
+    font-size: 1rem;
+    font-weight: 540;
+    flex: none;
+}
+
+.generalLabel {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.subHeaderStyle {
+    font-size: 2rem;
+    margin-right: 3rem;
+    font-weight: 600;
+}
+
+/* styling for overview*/
+
+.tableContainer{
+    margin-top:5rem;
+}
+
+.iconStyle {
+    background-color: white;
+}
+.pageContainer{
+}
+.header{
+    color: black;
+}
+/* Modal styling */
+.dialogContainer {
+    padding: 2rem;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+}
+.dialogHeader {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+.dialogForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.dialogForm label {
+    font-size: 1.2rem;
+    font-weight: 500;
+    text-align: left;
+}
+.dialogForm input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    width: 100%;
+}
+.dialogButtonContainer {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+.customDialogHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #ddd;
+}
+/* Aangepaste sluitknop */
+.closeButton {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    transition: color 0.3s ease;
+}
+.closeButton:hover {
+    color: red;
+}
+.dialogButton {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+.closeButton {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    transition: color 0.3s ease;
+}
+.closeButton:hover {
+    color: red;
+}
+.editButton {
+    margin-right: 2px;
+}
+.deleteButton {
+    background-color: red;
+}
+.textInput{
+    outline: none;
+    box-shadow: none;
+    border: 2px solid #a19b9b;
+    margin-left: 43px;
+}
+.textInputEducation{
+    outline: none;
+    box-shadow: none;
+    border: 2px solid #a19b9b;
+    margin-left: 23%;
+}
+.educationName{
+    margin-left: 5%;
+}
+.editDialogHeader{
+    width: 100%;
+    text-align: center;
+}
+.dialogFooter{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.buttonLeft{
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+}
+.buttonRight{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.cardGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+    width: 90%;
+    max-width: 1200px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.cardHeader {
+    padding: 1rem;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cardHeader h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    color: #333;
+    font-weight: 600;
+}
+
+.cardContent {
+    padding: 1rem;
+    flex: 1;
+}
+
+.cardFooter {
+    padding: 1rem;
+    border-top: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.cardProperty {
+    margin-bottom: 0.75rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.propertyLabel {
+    font-weight: 500;
+    color: #666;
+}
+
+.propertyValue {
+    color: #333;
+}
+
+.cardActions {
+    display: flex;
+}
+
+.iconButton {
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 0.5rem;
+}
+.loadingContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 0;
+    color: #666;
+}
+
+.emptyState {
+    text-align: center;
+    padding: 3rem 0;
+    color: #666;
+    grid-column: 1 / -1;
+}
+
+.unlinkButton {
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 0.5rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #666;
+    cursor: pointer;
+}
+
+.linkButton {
+    background-color: #e8f4ff;
+    border: 1px solid #b3d7ff;
+    border-radius: 4px;
+    padding: 0.5rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #0185D2;
+    cursor: pointer;
+}
+
+.linkScreenDialog {
+    min-width: 600px;
+}
+

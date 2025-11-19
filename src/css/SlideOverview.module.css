@@ -1,0 +1,72 @@
+.slideTemplate {
+    width: 19.8rem;
+    height: 9.8rem;
+    border: solid 2px black !important;
+    position: relative;
+    overflow: hidden;
+    transition: filter 0.3s ease-in-out;
+}
+
+    .slideTemplate .slideContent {
+        position: relative;
+        z-index: 1;
+    }
+
+.slideViewStyleSelect {
+    margin-bottom: 1rem;
+}
+
+.slideGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.labelStyle {
+    display: inline-block;
+    white-space: pre-wrap;
+    z-index: 2;
+    position: absolute;
+}
+
+.slideImageDiv {
+    overflow: hidden;
+    z-index: 1;
+    position: absolute;
+}
+
+.imageStyle {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hidden {
+    display: none;
+    position: absolute;
+    bottom: 0.5rem;
+    right: 0.5rem;
+    z-index: 3;
+    gap: 0.5rem;
+}
+
+.slideTemplate:hover .hidden {
+    display: flex;
+}
+
+.slideTemplate:hover .slideContent {
+    filter: blur(5px);
+}
+
+.buttonContainer {
+    margin-right: 4rem;
+    margin-bottom: 3rem;
+    gap: 3rem;
+    display: flex;
+    z-index: 4;
+}
+
+.changeButton{
+    margin-top:1rem;
+}

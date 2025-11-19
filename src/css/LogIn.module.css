@@ -1,0 +1,40 @@
+.loginContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.header {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.formContainer {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+.fieldGroup {
+    margin-bottom: 10px;
+}
+
+.submitButton {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #535bf2;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.submitButton:hover {
+    background-color: #434bf2;
+}
+
+.errorMessage {
+    color: red;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}

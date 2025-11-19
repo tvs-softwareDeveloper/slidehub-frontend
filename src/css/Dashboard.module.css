@@ -1,0 +1,18 @@
+.dashboardButton {
+    background-color: #0185D2;
+    color: white;
+    width: 18rem;
+    height:10em;
+}
+
+.dashboardButton:hover{
+    border:solid 3px lightblue;
+}
+
+.buttonContainer {
+    gap: 2rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+

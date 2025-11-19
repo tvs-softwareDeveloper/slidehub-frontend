@@ -1,0 +1,73 @@
+/*Closed sidenav*/
+
+.sidenavClosed {
+    cursor: pointer;
+    background-color: #0185D2;
+    float: left;
+    height: 100vh;
+    width: 4rem;
+    border-radius: 0rem;
+    border: none;
+}
+
+.iconsClosed {
+    margin-top: 1rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    color: white;
+}
+
+/*Open sidenav*/
+
+.sidenav {
+    background-color: #0185D2;
+    width: 15rem;
+}
+
+.navLabel {
+    color: white;
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin-left: 1.5rem;
+    cursor: pointer;
+}
+
+.iconStyle {
+    margin-top: 0.4rem;
+    color: white;
+    margin-right: 1.5rem;
+    float: right;
+}
+
+.navItem:hover {
+    background-color: #00A2FF;
+}
+
+.navItem {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    cursor: pointer;
+}
+
+.navHeader {
+    color: white;
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin-top:1rem;
+    text-align:center;
+    cursor: pointer;
+}
+
+.listItems {
+    display: flex;
+    flex-direction: column;
+}
+
+.logoutButton {
+    all: unset;
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
+}
